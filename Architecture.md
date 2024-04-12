@@ -1,9 +1,3 @@
-|   Layer   |   Technology   |   Stack   |  _Alternatives_  |
-| ========= | ============== | ========= | ================ |
-|  Web App  | Hydrating SPA  | elm-pages | ts, Vue, React...|
-|  
-
-
 
 +-------------------+---------------+-----------------------+---------------------------+
 | Layer             | Technology    |   Stack               |  _Stack Alternatives_     |
