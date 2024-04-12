@@ -5,13 +5,13 @@
 
 - [[Delight users]]
 
-- Welcome developers
+- [[Welcome developers]]
 
-- Maintain a sustainable codebase
+- [[Maintain a sustainable codebase]]
 
 
 ### This Prototype
 
-- Scale and Scope
+- [[Scale and Scope]]
 
-- Architecture
+- [[Architecture]]
