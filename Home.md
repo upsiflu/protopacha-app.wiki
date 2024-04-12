@@ -5,7 +5,7 @@
 
 - [[Delight users]]
 
-- [[Welcome developers]]
+- [[Welcome contributors]]
 
 - [[Maintain a sustainable codebase]]
 
