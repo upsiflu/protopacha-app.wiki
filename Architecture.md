@@ -1,4 +1,3 @@
-## User
 
 ### Browser
 
@@ -17,11 +16,14 @@
 - [ ] elm-pages
 - [ ] elm-graphql
 - [ ] GraphQL endpoint script
+- [ ] Blob storage as a simple query cache on netlify
 
 
-## App Data (Backend)
+### App Data (nhost)
 
-- [ ] 
+- [ ] GraphQL server (Apollo)
+- [ ] Auto-generated GraphQL Schema (Hasura)
+- [ ] Database (Postgres)
 
 
 
