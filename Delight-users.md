@@ -1,11 +1,16 @@
 _User experience is mostly about barrier reduction. We design for low-end devices and accessibility._
 
-### Extremely high speed. Load times under 500ms, and Ui response times under 200ms
+### Quick response time on all devices 
 
+- Load times under 500ms, and Ui response times under 300ms in any circumstance
 - Minimal Asset Size
 - Preference of SSG over SSR
+- In-flight/pending Ui affordances only where 300ms may be exceeded
+- CDN
+- Database replication near the app
 - Lazy-loading of below-the-fold content or pagination
 - Stylized images (e.g. dithered duotone)
+
 
 ### User experience in accord with our values
 
