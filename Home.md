@@ -3,7 +3,7 @@
 
 ### Tenets
 
-- Delight users
+- [[Delight users]]
 
 - Welcome developers
 
